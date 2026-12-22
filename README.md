@@ -1,96 +1,88 @@
 <div align="center">
- 
-[![Header](https://capsule-render.vercel.app/api?type=rect&color=050005,1A0026,2D0050&height=190&section=header&text=KOMAL_HARSHITA.exe&fontColor=FFE4FF&fontSize=38&fontAlignY=48&fontAlign=50&desc=%5B+DATA_ANALYST+%7C+CS_ENGINEER+%7C+PROBLEM_SOLVER+%5D&descColor=FF79C6&descAlignY=68&descSize=14)](https://github.com/komalharshita)
- 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=16&duration=2500&pause=700&color=BF5FFF&center=true&vCenter=true&width=560&lines=loading+skills...+%5BDONE%5D;executing+data_analysis.py...;querying+SQL_database...+%5BROWS%3A+%E2%88%9E%5D;building+power_bi_dashboard...)](https://git.io/typing-svg)
 
-[![Profile Views](https://komarev.com/ghpvc/?username=komalharshita&label=PROFILE+VIEWS&color=BF5FFF&style=for-the-badge&labelColor=1A0026)](https://github.com/komalharshita)
-[![Portfolio](https://img.shields.io/badge/💜_Portfolio-Visit_Site-BF5FFF?style=for-the-badge&labelColor=1A0026)](https://komalharshita.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-FF2D78?style=for-the-badge&logo=linkedin&logoColor=1A0026&labelColor=1A0026)](https://linkedin.com/komalharshita)
-[![Kaggle](https://img.shields.io/badge/Kaggle-FF79C6?style=for-the-badge&logo=kaggle&logoColor=1A0026&labelColor=1A0026)](https://kaggle.com/komalharshita)
+<!-- Replace these local assets with your own SVG files in an /assets folder. -->
+<img src="assets/pixel-banner.svg" alt="Komal Harshita — Data Storytelling" width="100%"/>
 
-</div>
+<br/>
 
----
+[![Portfolio](https://img.shields.io/badge/Portfolio-Explore%20my%20work-8064C8?style=for-the-badge&logo=vercel&logoColor=white)](https://komal-harshita.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-6F83C8?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/komalharshita/)
+[![Kaggle](https://img.shields.io/badge/Kaggle-Find%20my%20notebooks-789BCB?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/komalharshita)
+[![YouTube](https://img.shields.io/badge/YouTube-Data%20by%20Komal-B184D6?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@databykomal)
 
-## ✦ about me
-
-```
-🦋  Role      →  CS Engineering Student · Aspiring Data Analyst
-🦋  Focus     →  Business & Data Analytics · Problem Solving
-🦋  Learning  →  Power BI · Advanced SQL · Python · R
-🦋  Skills    →  Data Wrangling · Visualization · ML Fundamentals
-🦋  Status    →  Open to Internships, Collaborations, Open Source
-```
-
----
-
-## ✦ tech stack
-
-<div align="center">
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="50"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/r/r-original.svg" width="50"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="50"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="50"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" width="50"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="50"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" width="50"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="50"/>
-
-<br><br>
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="50"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" width="50"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" width="50"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/databricks/databricks-original.svg" width="50"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" width="50"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="50"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg" width="50"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/notion/notion-original.svg" width="50"/>
-
-<br><br>
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="50"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="50"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" width="50"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/plotly/plotly-original.svg" width="50"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="50"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kaggle/kaggle-original.svg" width="50"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/streamlit/streamlit-original.svg" width="50"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg" width="50"/>
+<img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=600&size=20&duration=2800&pause=900&color=8064C8&center=true&vCenter=true&width=760&height=42&lines=Turning+data+into+stories+%E2%9C%A8;Exploring+Data+Analytics+%26+Business+Intelligence;Building+with+Python+%C2%B7+SQL+%C2%B7+Power+BI;Learning%2C+building%2C+and+sharing+along+the+way" alt="typing introduction"/>
 
 </div>
 
 ---
 
-## ✦ github trophies
+## ✦ About me
+
+Hey, I'm **Komal Harshita** — a Computer Science Engineering student at **NMIET, Pune**, interested in the intersection of **data analytics, business intelligence, and technology**.
+
+I like asking questions, exploring datasets, and turning raw information into clear insights and stories. I'm building my skills through hands-on projects, internships, collaborative communities, and continuous learning.
+
+- **Focus:** Data Analytics · Business Intelligence · Data Storytelling
+- **Working with:** Python · SQL · Pandas · Power BI · Excel
+- **Exploring:** Statistics · Data Visualization · Machine Learning fundamentals · AI-powered analytics
+- **Currently:** Building practical projects and strengthening my analytical foundations
+- **Open to:** Data analytics / BI internships, collaborations, and open-source opportunities
+
+---
+
+## ✦ Tech stack
+
+**Languages & data**
+
+![Python](https://img.shields.io/badge/Python-E9E2FF?style=flat-square&logo=python&logoColor=59438A)
+![SQL](https://img.shields.io/badge/SQL-E9E2FF?style=flat-square&logo=postgresql&logoColor=59438A)
+![R](https://img.shields.io/badge/R-E9E2FF?style=flat-square&logo=r&logoColor=59438A)
+![Pandas](https://img.shields.io/badge/Pandas-E9E2FF?style=flat-square&logo=pandas&logoColor=59438A)
+![NumPy](https://img.shields.io/badge/NumPy-E9E2FF?style=flat-square&logo=numpy&logoColor=59438A)
+
+**Analytics & visualization**
+
+![Power BI](https://img.shields.io/badge/Power%20BI-DCD7FF?style=flat-square&logo=powerbi&logoColor=59438A)
+![Excel](https://img.shields.io/badge/Excel-DCD7FF?style=flat-square&logo=microsoftexcel&logoColor=59438A)
+![Tableau](https://img.shields.io/badge/Tableau-DCD7FF?style=flat-square&logo=tableau&logoColor=59438A)
+![Plotly](https://img.shields.io/badge/Plotly-DCD7FF?style=flat-square&logo=plotly&logoColor=59438A)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-DCD7FF?style=flat-square&logo=python&logoColor=59438A)
+![Streamlit](https://img.shields.io/badge/Streamlit-DCD7FF?style=flat-square&logo=streamlit&logoColor=59438A)
+
+**Tools & platforms**
+
+![Git](https://img.shields.io/badge/Git-E9E2FF?style=flat-square&logo=git&logoColor=59438A)
+![GitHub](https://img.shields.io/badge/GitHub-E9E2FF?style=flat-square&logo=github&logoColor=59438A)
+![Jupyter](https://img.shields.io/badge/Jupyter-E9E2FF?style=flat-square&logo=jupyter&logoColor=59438A)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-E9E2FF?style=flat-square&logo=postgresql&logoColor=59438A)
+![Google Cloud](https://img.shields.io/badge/Google%20Cloud-E9E2FF?style=flat-square&logo=googlecloud&logoColor=59438A)
+![Canva](https://img.shields.io/badge/Canva-E9E2FF?style=flat-square&logo=canva&logoColor=59438A)
+
+---
+
+## ✦ GitHub stats
 
 <div align="center">
 
-[![Trophies](https://github-trophies.vercel.app/?username=komalharshita&theme=midnight-purple&no-frame=true&no-bg=true&margin-w=1&cache_seconds=86400)](https://github.com/komalharshita)
+<img src="https://github-readme-stats.vercel.app/api?username=komalharshita&show_icons=true&hide_border=true&bg_color=F7F3FF&title_color=6F56A8&text_color=554A70&icon_color=8B73C7" alt="Komal's GitHub stats" height="170"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=komalharshita&layout=compact&hide_border=true&bg_color=F7F3FF&title_color=6F56A8&text_color=554A70" alt="Top languages" height="170"/>
+
+<img src="https://streak-stats.demolab.com/?user=komalharshita&background=F7F3FF&ring=8B73C7&fire=8B73C7&currStreakLabel=6F56A8&sideLabels=6F56A8&currStreakNum=554A70&sideNums=554A70&dates=8A7CA5&border=DED4F2" alt="GitHub streak" height="170"/>
 
 </div>
 
 ---
 
-## ✦ github stats
-
-<div align="center">
-  <img src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=komalharshita&theme=2077" width="38%" height="auto" style="display: inline;" />
-  <img src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=komalharshita&theme=2077" width="38%" height="auto" style="display: inline;" />
-</div>
-
----
-
-## ✦ contribution matrix
+## ✦ Contribution garden
 
 <div align="center">
 
+<!-- This animation requires a GitHub Actions workflow to generate the SVG in the output branch. -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/komalharshita/komalharshita/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/komalharshita/komalharshita/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/komalharshita/komalharshita/output/github-contribution-grid-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/komalharshita/komalharshita/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/komalharshita/komalharshita/output/github-contribution-grid-snake.svg"/>
+  <img alt="GitHub contribution graph animation" src="https://raw.githubusercontent.com/komalharshita/komalharshita/output/github-contribution-grid-snake.svg" width="100%"/>
 </picture>
 
 </div>
@@ -99,6 +91,25 @@
 
 <div align="center">
 
-*"Data is the new oil, and I'm here to refine it."*
+### ✦ Let's connect
+
+I share projects, learning notes, and bite-sized data stories across my platforms.
+
+[**Portfolio**](https://komal-harshita.vercel.app/)
+&nbsp; · &nbsp;
+[**LinkedIn**](https://www.linkedin.com/in/komalharshita/)
+&nbsp; · &nbsp;
+[**Kaggle**](https://www.kaggle.com/komalharshita)
+&nbsp; · &nbsp;
+[**YouTube — @databykomal**](https://www.youtube.com/@databykomal)
+&nbsp; · &nbsp;
+[**GitHub**](https://github.com/komalharshita)
+
+<br/>
+
+*Stay curious. Ask better questions. Find the story in the data.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:C9D9FF,50:DCCEFF,100:EEE7FF&height=100&section=footer" width="100%" alt="Lavender footer"/>
 
 </div>
+
