@@ -60,19 +60,6 @@ I like asking questions, exploring datasets, and turning raw information into cl
 
 ---
 
-## ✦ GitHub stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=komalharshita&show_icons=true&hide_border=true&bg_color=F7F3FF&title_color=6F56A8&text_color=554A70&icon_color=8B73C7" alt="Komal's GitHub stats" height="170"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=komalharshita&layout=compact&hide_border=true&bg_color=F7F3FF&title_color=6F56A8&text_color=554A70" alt="Top languages" height="170"/>
-
-<img src="https://streak-stats.demolab.com/?user=komalharshita&background=F7F3FF&ring=8B73C7&fire=8B73C7&currStreakLabel=6F56A8&sideLabels=6F56A8&currStreakNum=554A70&sideNums=554A70&dates=8A7CA5&border=DED4F2" alt="GitHub streak" height="170"/>
-
-</div>
-
----
 
 ## ✦ Contribution garden
 
