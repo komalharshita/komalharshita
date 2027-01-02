@@ -5,10 +5,20 @@
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Explore%20my%20work-8064C8?style=for-the-badge&logo=vercel&logoColor=white)](https://komal-harshita.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-6F83C8?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/komalharshita/)
-[![Kaggle](https://img.shields.io/badge/Kaggle-Find%20my%20notebooks-789BCB?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/komalharshita)
-[![YouTube](https://img.shields.io/badge/YouTube-Data%20by%20Komal-B184D6?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@databykomal)
+### ✦ Let's connect
+
+I share projects, learning notes, and bite-sized data stories across my platforms.
+
+[**Portfolio**](https://komal-harshita.vercel.app/)
+&nbsp; · &nbsp;
+[**LinkedIn**](https://www.linkedin.com/in/komalharshita/)
+&nbsp; · &nbsp;
+[**Kaggle**](https://www.kaggle.com/komalharshita)
+&nbsp; · &nbsp;
+[**YouTube — @databykomal**](https://www.youtube.com/@databykomal)
+&nbsp; · &nbsp;
+[**GitHub**](https://github.com/komalharshita)
+
 
 <img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=600&size=20&duration=2800&pause=900&color=8064C8&center=true&vCenter=true&width=760&height=42&lines=Turning+data+into+stories+%E2%9C%A8;Exploring+Data+Analytics+%26+Business+Intelligence;Building+with+Python+%C2%B7+SQL+%C2%B7+Power+BI;Learning%2C+building%2C+and+sharing+along+the+way" alt="typing introduction"/>
 
@@ -74,27 +84,7 @@ I like asking questions, exploring datasets, and turning raw information into cl
 
 </div>
 
----
-
 <div align="center">
-
-### ✦ Let's connect
-
-I share projects, learning notes, and bite-sized data stories across my platforms.
-
-[**Portfolio**](https://komal-harshita.vercel.app/)
-&nbsp; · &nbsp;
-[**LinkedIn**](https://www.linkedin.com/in/komalharshita/)
-&nbsp; · &nbsp;
-[**Kaggle**](https://www.kaggle.com/komalharshita)
-&nbsp; · &nbsp;
-[**YouTube — @databykomal**](https://www.youtube.com/@databykomal)
-&nbsp; · &nbsp;
-[**GitHub**](https://github.com/komalharshita)
-
-<br/>
-
-*Stay curious. Ask better questions. Find the story in the data.*
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:C9D9FF,50:DCCEFF,100:EEE7FF&height=100&section=footer" width="100%" alt="Lavender footer"/>
 
